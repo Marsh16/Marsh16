@@ -1,56 +1,73 @@
-# Hi there 👋, 
-**I'm Marsha a Software Engineer specializing in AI and iOS Development**
+<h1 align="center">こんにちは, I'm Marsha 👋</h1>
 
-Currently learning mobile development
-
-**Connect With Me**
-
-<div align="center">
-    <a href="https://www.instagram.com/marshalikorawung/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/marsha-alexis-likorawung-16b13a267/"><img src="https://img.shields.io/badge/Linkedin-%230A66C2.svg?style=for-the-badge&logo=Linkedin&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
-    <a href="https://portfolio-marsha.vercel.app/"><img src="https://img.shields.io/badge/portfolio-ED8B00?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" style="margin-bottom: 4px;" height="30px" target="_blank"/></a>
-</div>
-
-## Statistics
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4FF&center=true&vCenter=true&width=560&lines=Software+Engineer+%7C+Full-Stack;" alt="Typing SVG" />
+</p>
 
 <div align="center">
-    <img height="154" src="https://github-readme-stats-eight-theta.vercel.app/api?username=marsh16&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true"/>
-    <img height="154" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=marsh16&langs_count=8&layout=compact&hide_border=true&theme=radical"/>
+    <a href="https://www.instagram.com/marshalikorawung/"><img src="https://img.shields.io/badge/Instagram-00B4FF?style=for-the-badge&logo=Instagram&logoColor=white" height="30px"></a>
+    <a href="https://www.linkedin.com/in/marsha-alexis-likorawung-16b13a267/"><img src="https://img.shields.io/badge/Linkedin-00B4FF?style=for-the-badge&logo=Linkedin&logoColor=black" height="30px"></a>
+    <a href="https://portfolio-marsha.vercel.app/"><img src="https://img.shields.io/badge/portfolio-00B4FF?style=for-the-badge&logo=visual%20studio%20code&logoColor=black" height="30px"></a>
 </div>
 
-#### Languages, Tools, and Skills 🛠
+<br>
 
- <div align="center">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-    <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-    <img src="https://img.shields.io/badge/go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-    <img src="https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+> Somewhere between a hand-drawn world that takes its time and a neon city that never does — that's the pace I build at: patient on the craft, fast on the ship.
+
+### 💖 things i love
+
+<table>
+<tr>
+<td width="20%" valign="top">
+
+**Frieren: Beyond Journey's End**
+slow, deliberate, plays the long game
+
+</td>
+<td width="20%" valign="top">
+
+**Cyberpunk: Edgerunners**
+neon, chaos, full send
+
+</td>
+<td width="20%" valign="top">
+
+**Pantheon**
+minds as code, consciousness as architecture
+
+<td width="20%" valign="top">
+
+**Panic! at the Disco**
+on loop while I code and Kpop Demon Hunter songs
+
+</td>
+</tr>
+</table>
+
+### ⚡ core stack
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Swift-00B4FF?style=for-the-badge&logo=swift&logoColor=white"/>
+    <img src="https://img.shields.io/badge/SwiftUI-00B4FF?style=for-the-badge&logo=swift&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Python-00B4FF?style=for-the-badge&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/React-00B4FF?style=for-the-badge&logo=react&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Next.js-00B4FF?style=for-the-badge&logo=next.js&logoColor=white"/>
     <br>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-    <img src="https://img.shields.io/badge/Next-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-    <img src="https://img.shields.io/badge/postgresql-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-    <img src="https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-    <br>
-    <img src="https://img.shields.io/badge/flutter-06B6D4?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-    <img src="https://img.shields.io/badge/kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-    <img src="https://img.shields.io/badge/swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-    <img src="https://img.shields.io/badge/firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
-    <br/>
-    <img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-    <img src="https://img.shields.io/badge/golang-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang" />
-     <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Tensorflow" />
-    <img src="https://img.shields.io/badge/keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
-    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-    <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-    <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="Numpy" />
-    <img src="https://img.shields.io/badge/onesignal-813CF9?style=for-the-badge&logo=onesignal&logoColor=white" alt="Onesignal" />
-    <img src="https://img.shields.io/badge/gemini-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Gemini" />
-    <img src="https://img.shields.io/badge/openai-FF6F00?style=for-the-badge&logo=google-cloud&logoColor=white" alt="OpenAI" />
-    <img src="https://img.shields.io/badge/ibm_watsonx-161616?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Watsonx" />
-    <img src="https://img.shields.io/badge/vercel-%230070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel" />
-    <br>
+    <img src="https://img.shields.io/badge/Node.js-FCEE0C?style=for-the-badge&logo=node.js&logoColor=black"/>
+    <img src="https://img.shields.io/badge/NestJS-FCEE0C?style=for-the-badge&logo=nestjs&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Expo-FCEE0C?style=for-the-badge&logo=expo&logoColor=black"/>
+    <img src="https://img.shields.io/badge/PostgreSQL-FCEE0C?style=for-the-badge&logo=postgresql&logoColor=black"/>
+</p>
+
+<br>
+
+### 📊 GitHub Stats
+
+<div align="center">
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=marsh16&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=marsh16&langs_count=8&layout=compact&hide_border=true&theme=tokyonight"/>
 </div>
+
+<br>
+
+<p align="center"><i>slow build, fast ship, always leveling up 🔥</i></p>
