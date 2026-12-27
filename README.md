@@ -4,12 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4FF&center=true&vCenter=true&width=560&lines=Software+Engineer+%7C+Full-Stack;" alt="Typing SVG" />
 </p>
 
-<div align="center">
-    <a href="https://www.instagram.com/marshalikorawung/"><img src="https://img.shields.io/badge/Instagram-00B4FF?style=for-the-badge&logo=Instagram&logoColor=white" height="30px"></a>
-    <a href="https://www.linkedin.com/in/marsha-alexis-likorawung-16b13a267/"><img src="https://img.shields.io/badge/Linkedin-00B4FF?style=for-the-badge&logo=Linkedin&logoColor=black" height="30px"></a>
-    <a href="https://portfolio-marsha.vercel.app/"><img src="https://img.shields.io/badge/portfolio-00B4FF?style=for-the-badge&logo=visual%20studio%20code&logoColor=black" height="30px"></a>
-</div>
-
 <br>
 
 > Somewhere between a hand-drawn world that takes its time and a neon city that never does — that's the pace I build at: patient on the craft, fast on the ship.
