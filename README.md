@@ -6,7 +6,7 @@
 
 <br>
 
-> Somewhere between a hand-drawn world that takes its time and a neon city that never does — that's the pace I build at: patient on the craft, fast on the ship.
+> I build web and iOS apps. I made [BillBro](https://github.com/Marsh16/BillBro), an app for splitting bills, and [Skills Not Tragedies](https://marsh16.github.io/pretty-odd-skills/), a set of open source AI tools.
 
 ### 💖 things i love
 
