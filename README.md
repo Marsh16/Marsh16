@@ -63,5 +63,3 @@ on loop while I code and Kpop Demon Hunter songs
 </div>
 
 <br>
-
-<p align="center"><i>slow build, fast ship, always leveling up 🔥</i></p>
